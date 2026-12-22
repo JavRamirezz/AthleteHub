@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "420943025223",
+    "project_id": "athlete-hub-pj6581",
+    "storage_bucket": "athlete-hub-pj6581.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420943025223:android:52216ee560cb58e3f00d62",
+        "android_client_info": {
+          "package_name": "com.mycompany.athletehub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "420943025223-rgo0ndfg2ssmo7co863kc6ftg696hu4h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.athletehub",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "420943025223-fb9ufp214ukhjcq4vkcm325hu1g5qg36.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADtn8O1CZRHFBaoiLqXZI7MAa17SEGpJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "420943025223-fb9ufp214ukhjcq4vkcm325hu1g5qg36.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "420943025223-5gmosq81j0bppi2kr14fhn8v4p2lkl7i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.athletehub"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420943025223:android:d5094201dce1d549f00d62",
+        "android_client_info": {
+          "package_name": "edu.uri.csc305.f26t5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "420943025223-i666ontldi4oi38s9ll65f10ms8m8be8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.uri.csc305.f26t5",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "420943025223-fb9ufp214ukhjcq4vkcm325hu1g5qg36.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADtn8O1CZRHFBaoiLqXZI7MAa17SEGpJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "420943025223-fb9ufp214ukhjcq4vkcm325hu1g5qg36.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "420943025223-5gmosq81j0bppi2kr14fhn8v4p2lkl7i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.athletehub"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
